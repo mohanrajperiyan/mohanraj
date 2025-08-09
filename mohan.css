@@ -1,0 +1,31 @@
+:root {
+  --primary: #4a90e2;
+  --secondary: #f5f7fa;
+  --highlight: #ffd700;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { display: flex; height: 100vh; font-family: 'Segoe UI', sans-serif; }
+.sidebar {
+  width: 220px; background: var(--primary); color: white; padding: 1.5rem;
+}
+.sidebar h2 { font-size: 1.5rem; }
+.sidebar button { background: var(--highlight); border: none; padding: 10px; margin-bottom: 1rem; cursor: pointer; border-radius: 4px; }
+.sidebar ul { list-style: none; }
+.sidebar li { padding: 0.5rem; cursor: pointer; border-radius: 4px; }
+.sidebar li:hover, .sidebar li.active { background: rgba(255,255,255,0.2); }
+
+.main { flex: 1; display: flex; flex-direction: column; }
+#searchBar { padding: 1rem; background: var(--secondary); }
+#searchBar input { width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px; }
+.pane { padding: 1rem; flex: 1; overflow: auto; }
+.hidden { display: none; }
+#composePane input, #composePane textarea { width: 100%; margin-bottom: 0.5rem; padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px; }
+#composePane textarea { height: 200px; resize: vertical; }
+#sendBtn, #backBtn { background: var(--primary); color: white; border: none; padding: 0.5rem 1rem; cursor: pointer; border-radius: 4px; }
+
+#emailList li { padding: 0.6rem; border-bottom: 1px solid #eee; cursor: pointer; transition: background 0.2s; }
+#emailList li:hover { background: var(--secondary); }
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+  body { flex-direction: column; }
+}

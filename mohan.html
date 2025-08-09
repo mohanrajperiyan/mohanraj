@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Mail App</title>
+  <link rel="stylesheet" href="mohan.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>Inbox</h2>
+    <button id="composeBtn">Compose ✉</button>
+    <ul id="folderList">
+      <li data-folder="inbox" class="active">Inbox</li>
+      <li data-folder="starred">Starred</li>
+      <li data-folder="sent">Sent</li>
+      <li data-folder="drafts">Drafts</li>
+    </ul>
+  </aside>
+  <main class="main">
+    <div id="searchBar">
+      <input type="text" id="searchEmails" placeholder="Search emails...">
+    </div>
+    <div id="composePane" class="pane hidden">
+        <input type="text" id="composefrom" placeholder="From" />
+      <input type="text" id="composeTo" placeholder="To" />
+      <input type="text" id="composeSubject" placeholder="Subject" />
+      <textarea id="composeBody" placeholder="Write your message..."></textarea>
+      <button id="sendBtn">Send</button>
+    </div>
+    <div id="emailListPane" class="pane">
+      <ul id="emailList"></ul>
+    </div>
+    <div id="emailDetailPane" class="pane hidden">
+      <h3 id="detailSubject"></h3>
+      <p id="detailBody"></p>
+      <button id="backBtn">Back to List</button>
+    </div>
+  </main>
+  <script src="mohan.javascript" defer></script>
+</body>
+</html>
